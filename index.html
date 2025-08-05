@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome - SkyTech</title>
+    <style>
+        /* Mengatur dasar halaman */
+        body, html {
+            height: 100%;
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            overflow: hidden; /* Mencegah scroll */
+        }
+
+        /* Kontainer utama untuk landing page */
+        .landing-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center; /* Center vertikal */
+            align-items: center;     /* Center horizontal */
+            height: 100%;
+            width: 100%;
+            background-color: #0d2c54; /* Warna biru tua dari gambar */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Gaya untuk logo */
+        .logo {
+            max-width: 100px;
+            margin-bottom: 40px;
+        }
+
+        /* Gaya untuk headline utama */
+        .headline {
+            font-size: 5vw; /* Ukuran font responsif */
+            font-weight: bold;
+            margin: 0;
+            line-height: 1.2;
+        }
+        
+        /* Memberi warna berbeda pada kata 'data' */
+        .headline .highlight {
+            color: #3b82f6; /* Warna biru muda dari gambar */
+        }
+
+        /* Gaya untuk tombol login */
+        .login-button {
+            display: inline-block;
+            margin-top: 50px;
+            padding: 15px 40px;
+            border: 2px solid white;
+            border-radius: 5px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .login-button:hover {
+            background-color: white;
+            color: #0d2c54; /* Warna background saat hover */
+        }
+        
+        /* Media query untuk layar yang lebih kecil */
+        @media (max-width: 768px) {
+            .headline {
+                font-size: 10vw;
+            }
+            .login-button {
+                font-size: 16px;
+                padding: 12px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="landing-container">
+        <img src="logo.png" alt="SkyTech Logo" class="logo">
+
+        <h1 class="headline">
+            Let <span class="highlight">data</span> lead<br>the way.
+        </h1>
+
+        <a href="login.php" class="login-button">Login to Dashboard</a>
+    </div>
+
+</body>
+</html>
